@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>عرض الفيديو</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: url('https://i.pinimg.com/originals/51/ae/a3/51aea3393b8234a1e69d8713a0a58bc3.gif') no-repeat center center fixed;
+            background-size: cover;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .video-container video {
+            max-width: 90%;
+            height: auto;
+            border: 2px solid #0000ff;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0, 0, 255, 0.7);
+        }
+    </style>
+</head>
+<body>
+    <div class="video-container">
+        <video autoplay loop controls muted>
+            <source src="https://files.catbox.moe/qboft5.mp4" type="video/mp4">
+            متصفحك لا يدعم تشغيل الفيديو
+        </video>
+    </div>
+</body>
+</html>
